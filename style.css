@@ -69,6 +69,7 @@ a:hover {
   background-color: #ffffff;
   border-left: 8px solid #1e6fff;
   border-radius: 12px;
+  box-shadow: 4px 4px 0px #1e6fff;
   margin: 24px auto;
   padding: 20px 30px;
   width: 700px;
