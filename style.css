@@ -96,6 +96,7 @@ a:hover {
 /* Bottom of the page */
 .footer {
   background-color: #0b1f4d;
+  border-top: 8px solid #1e6fff;
   color: #ffffff;
   font-family: "Pacifico", cursive;
   font-size: 22px;
