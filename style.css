@@ -29,6 +29,10 @@ h2 {
   padding-bottom: 5px;
 }
 
+li {
+  margin-bottom: 6px;
+}
+
 a {
   color: #1e6fff;
 }
