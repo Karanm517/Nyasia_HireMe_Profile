@@ -72,6 +72,10 @@ a:hover {
   width: 172px;
 }
 
+.photo-box:hover {
+  border-color: #ffffff;
+}
+
 .tagline {
   font-size: 22px;
   font-style: italic;
