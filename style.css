@@ -31,6 +31,10 @@ a {
   color: #1e6fff;
 }
 
+a:hover {
+  color: #0b1f4d;
+}
+
 /* Top of the page */
 .header {
   background-color: #0b1f4d;
