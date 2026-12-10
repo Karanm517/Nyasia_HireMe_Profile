@@ -1,4 +1,5 @@
 
+/* Main Page */
 * {
     box-sizing: border-box;
 }
@@ -109,7 +110,17 @@ body {
     margin-right: auto;
 }
 
-/* Experience */
+/* Images Under Selected Answers */
+.question-text img {
+    display: block;
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto 0;
+    border-radius: 10px;
+}
+
+/* Experience Section */
 .experience {
     background-color: white;
     width: 80%;
@@ -157,5 +168,9 @@ body {
 
     .header h1 {
         font-size: 34px;
+    }
+
+    .question-text img {
+        width: 220px;
     }
 }
