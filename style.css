@@ -6,6 +6,7 @@ body {
     color: #17365d;
 }
 
+/* Header */
 .header {
     background-color: #123b70;
     color: white;
@@ -23,6 +24,7 @@ body {
     font-size: 16px;
 }
 
+/* Navigation */
 .nav {
     background-color: #2675bd;
     text-align: center;
@@ -40,6 +42,7 @@ body {
     text-decoration: underline;
 }
 
+/* Introduction */
 .intro {
     background-color: white;
     margin: 35px auto;
@@ -48,34 +51,40 @@ body {
     max-width: 850px;
     text-align: center;
     border-radius: 12px;
-}
-
-.section-title {
-    text-align: center;
-    color: #123b70;
-    margin-top: 50px;
-    margin-bottom: 25px;
-}
-
-.question-card {
-    background-color: white;
-    width: 85%;
-    max-width: 950px;
-    margin: 25px auto;
-    padding: 20px;
-    border-radius: 12px;
-    display: flex;
-    align-items: center;
-    gap: 25px;
     box-sizing: border-box;
 }
 
+/* Section Headings */
+.section-title {
+    text-align: center;
+    color: #123b70;
+    margin: 45px auto 25px;
+}
+
+/* Individual Question Cards */
+.question-card {
+    background-color: white;
+    width: 80%;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    box-sizing: border-box;
+}
+
+/* Switches Image and Text Positions */
 .question-card.reverse {
     flex-direction: row-reverse;
 }
 
+/* Question Text */
 .question-text {
     flex: 1;
+    text-align: center;
 }
 
 .question-text h3 {
@@ -87,21 +96,25 @@ body {
     line-height: 1.7;
 }
 
+/* Question Images */
 .question-image {
     flex: 1;
+    text-align: center;
 }
 
 .question-image img {
     width: 100%;
-    height: 240px;
+    max-width: 320px;
+    height: 220px;
     object-fit: cover;
     border-radius: 10px;
 }
 
+/* Experience Section */
 .experience {
     background-color: white;
-    width: 85%;
-    max-width: 950px;
+    width: 80%;
+    max-width: 850px;
     margin: 25px auto;
     padding: 25px;
     border-radius: 12px;
@@ -110,12 +123,15 @@ body {
 
 .experience h3 {
     color: #2675bd;
+    text-align: center;
 }
 
 .experience p {
     line-height: 1.7;
+    text-align: center;
 }
 
+/* Footer */
 .footer {
     background-color: #123b70;
     color: white;
@@ -124,7 +140,9 @@ body {
     margin-top: 50px;
 }
 
+/* Mobile Layout */
 @media screen and (max-width: 650px) {
+
     .nav a {
         display: inline-block;
         margin: 7px;
@@ -133,6 +151,11 @@ body {
     .question-card,
     .question-card.reverse {
         flex-direction: column;
+        width: 90%;
+    }
+
+    .question-text {
+        width: 100%;
     }
 
     .question-image {
@@ -141,5 +164,14 @@ body {
 
     .question-image img {
         height: 220px;
+    }
+
+    .intro,
+    .experience {
+        width: 90%;
+    }
+
+    .header h1 {
+        font-size: 34px;
     }
 }
