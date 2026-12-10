@@ -1,4 +1,5 @@
 
+/* Main Page */
 body {
     margin: 0;
     font-family: 'Poppins', sans-serif;
@@ -46,12 +47,16 @@ body {
 .intro {
     background-color: white;
     margin: 35px auto;
-    padding: 25px;
+    padding: 30px;
     width: 80%;
     max-width: 850px;
     text-align: center;
     border-radius: 12px;
     box-sizing: border-box;
+}
+
+.intro h2 {
+    color: #2675bd;
 }
 
 /* Section Headings */
@@ -67,47 +72,33 @@ body {
     width: 80%;
     max-width: 850px;
     margin: 25px auto;
-    padding: 25px;
+    padding: 35px 30px;
     border-radius: 12px;
     display: flex;
-    align-items: center;
     justify-content: center;
-    gap: 30px;
+    align-items: center;
     box-sizing: border-box;
-}
-
-/* Switches Image and Text Positions */
-.question-card.reverse {
-    flex-direction: row-reverse;
+    text-align: center;
 }
 
 /* Question Text */
 .question-text {
-    flex: 1;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
     text-align: center;
 }
 
 .question-text h3 {
     color: #2675bd;
     font-size: 22px;
-}
-
-.question-text p {
-    line-height: 1.7;
-}
-
-/* Question Images */
-.question-image {
-    flex: 1;
     text-align: center;
 }
 
-.question-image img {
-    width: 100%;
-    max-width: 320px;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 10px;
+.question-text p {
+    line-height: 1.8;
+    text-align: center;
+    margin: 0 auto;
 }
 
 /* Experience Section */
@@ -116,9 +107,10 @@ body {
     width: 80%;
     max-width: 850px;
     margin: 25px auto;
-    padding: 25px;
+    padding: 30px;
     border-radius: 12px;
     box-sizing: border-box;
+    text-align: center;
 }
 
 .experience h3 {
@@ -127,7 +119,7 @@ body {
 }
 
 .experience p {
-    line-height: 1.7;
+    line-height: 1.8;
     text-align: center;
 }
 
@@ -149,26 +141,10 @@ body {
     }
 
     .question-card,
-    .question-card.reverse {
-        flex-direction: column;
-        width: 90%;
-    }
-
-    .question-text {
-        width: 100%;
-    }
-
-    .question-image {
-        width: 100%;
-    }
-
-    .question-image img {
-        height: 220px;
-    }
-
     .intro,
     .experience {
         width: 90%;
+        padding: 25px 20px;
     }
 
     .header h1 {
